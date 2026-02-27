@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Illustrateur & Développeur Front-end</title>
+  <meta name="description" content="Portfolio créatif — design chaud, illustrations front-end, projet participatif autofinancé." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================== NAV ====================== -->
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="#accueil" class="nav__logo">Asmir<span>.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__links" id="navLinks" role="list">
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#a-propos">À propos</a></li>
+      <li><a href="#soutenir">Soutenir</a></li>
+      <li><a href="#contact" class="nav__cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ====================== HERO ====================== -->
+  <section class="hero" id="accueil" aria-label="Introduction">
+    <div class="hero__content">
+      <span class="hero__tag handwritten">✦ Projet participatif autofinancé</span>
+      <h1 class="hero__title">
+        Design chaud &amp;<br /><em>illustrations</em><br />front-end
+      </h1>
+      <p class="hero__text">
+        Bienvenue dans mon univers créatif — où les couleurs chaudes rencontrent le code.
+        Je conçois des expériences visuelles expressives, loin des gabarits froids et impersonnels.
+      </p>
+      <div class="hero__actions">
+        <a href="#projets" class="btn btn--primary">Voir les projets ✦</a>
+        <a href="#soutenir" class="btn btn--outline">Soutenir le projet 🤝</a>
+      </div>
+      <div class="hero__scroll-hint">Scroll pour découvrir</div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__floating-dot"></div>
+      <div class="hero__floating-dot"></div>
+      <div class="hero__floating-dot"></div>
+      <div class="hero__blob"></div>
+      <div class="hero__badge">
+        <span class="hero__badge-icon">🎨</span>
+        <div>
+          <strong>Illustration & Code</strong>
+          <span>Front-end créatif</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== COMPÉTENCES ====================== -->
+  <section class="section" id="competences" aria-label="Compétences">
+    <div class="section__header">
+      <span class="section__label handwritten">Ce que je maîtrise</span>
+      <h2 class="section__title">Compétences &amp; Services</h2>
+      <p class="section__desc">
+        Un éventail de savoir-faire pour donner vie à vos idées avec chaleur et créativité.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-skill="90">
+        <span class="skill-card__icon">🎨</span>
+        <h3 class="skill-card__title">Illustration numérique</h3>
+        <p class="skill-card__text">
+          Création d'illustrations expressives, univers graphiques chaleureux, adaptés au web et à l'impression.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-skill="85">
+        <span class="skill-card__icon">💻</span>
+        <h3 class="skill-card__title">Développement Front-end</h3>
+        <p class="skill-card__text">
+          HTML5, CSS3, JavaScript — interfaces vivantes, typographies soignées, animations douces et responsives.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-skill="80">
+        <span class="skill-card__icon">✍️</span>
+        <h3 class="skill-card__title">Direction artistique</h3>
+        <p class="skill-card__text">
+          Identité visuelle, choix typographiques expressifs, palettes chaudes qui racontent une histoire.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-skill="75">
+        <span class="skill-card__icon">📐</span>
+        <h3 class="skill-card__title">UI / UX Design</h3>
+        <p class="skill-card__text">
+          Maquettes Figma, prototypes interactifs, expériences utilisateur intuitives et esthétiques.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-skill="70">
+        <span class="skill-card__icon">🌐</span>
+        <h3 class="skill-card__title">Intégration web</h3>
+        <p class="skill-card__text">
+          Intégration pixel-perfect, optimisation des performances, accessibilité et bonnes pratiques SEO.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+
+      <div class="skill-card" data-skill="88">
+        <span class="skill-card__icon">🖋️</span>
+        <h3 class="skill-card__title">Typographie créative</h3>
+        <p class="skill-card__text">
+          Sélection et mise en scène de polices expressives — serif chaleureux, manuscrites, et sans-serif modernes.
+        </p>
+        <div class="skill-card__bar-wrap">
+          <div class="skill-card__bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PROJETS ====================== -->
+  <div class="projects-section" id="projets" aria-label="Projets">
+    <div class="section">
+      <div class="section__header">
+        <span class="section__label handwritten">Réalisations</span>
+        <h2 class="section__title">Mes projets</h2>
+        <p class="section__desc">
+          Explorez une sélection de travaux mêlant illustration, design chaud et code front-end.
+        </p>
+      </div>
+
+      <div class="projects-filter" role="group" aria-label="Filtrer les projets">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="illustration">Illustration</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="identite">Identité</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <article class="project-card" data-category="illustration">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #ffcb8e, #e8732a);"></div>
+            <span class="project-card__thumb-emoji">🌅</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Illustration</span>
+            <h3 class="project-card__title">Série Aurores</h3>
+            <p class="project-card__text">
+              Collection d'illustrations numériques inspirées des couleurs chaudes de l'aube — orangers, roses dorés et ciels embrasés.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">Procreate</span>
+                <span class="stack-tag">SVG</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #7ec8a4, #3d9970);"></div>
+            <span class="project-card__thumb-emoji">🌿</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web</span>
+            <h3 class="project-card__title">Jardin Numérique</h3>
+            <p class="project-card__text">
+              Site vitrine pour une herboristerie artisanale. Typographie manuscrite, animations organiques et palettes végétales.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">HTML/CSS</span>
+                <span class="stack-tag">JS</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="identite">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #f2b33b, #c44f15);"></div>
+            <span class="project-card__thumb-emoji">🏺</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Identité visuelle</span>
+            <h3 class="project-card__title">Atelier Terracotta</h3>
+            <p class="project-card__text">
+              Identité complète pour un atelier de poterie : logo, palette terracotta &amp; ocre, cartes de visite et emballages.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">Figma</span>
+                <span class="stack-tag">Illustrator</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #f25c3b, #7d2d08);"></div>
+            <span class="project-card__thumb-emoji">🔥</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web</span>
+            <h3 class="project-card__title">Feu &amp; Forge</h3>
+            <p class="project-card__text">
+              Portfolio interactif pour un artisan ferronnier. Fond sombre, typographies bold, animations de flamme en CSS.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">CSS</span>
+                <span class="stack-tag">GSAP</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="illustration">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #ffe8cc, #ff9f4a);"></div>
+            <span class="project-card__thumb-emoji">🦋</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Illustration</span>
+            <h3 class="project-card__title">Métamorphoses</h3>
+            <p class="project-card__text">
+              Série illustrée sur les transformations — faune, flore et figures humaines entremêlées dans des compositions dorées.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">Aquarelle</span>
+                <span class="stack-tag">Scan</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="identite">
+          <div class="project-card__thumb">
+            <div class="project-card__thumb-bg"
+                 style="background: linear-gradient(135deg, #ffcb8e, #7ec8a4);"></div>
+            <span class="project-card__thumb-emoji">☕</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Identité visuelle</span>
+            <h3 class="project-card__title">Café Nomade</h3>
+            <p class="project-card__text">
+              Branding pour un café ambulant — logo chaleureux, illustrations de grains et de paysages sur les packagings.
+            </p>
+            <div class="project-card__footer">
+              <a href="#" class="project-card__link">Voir le projet →</a>
+              <div class="project-card__stack">
+                <span class="stack-tag">Illustrator</span>
+                <span class="stack-tag">Print</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== À PROPOS ====================== -->
+  <section class="section" id="a-propos" aria-label="À propos">
+    <div class="about">
+      <div class="about__visual" aria-hidden="true">
+        <div class="about__portrait">🎨</div>
+        <div class="about__sticker handwritten">
+          Projet<br />participatif<br />🌟
+        </div>
+      </div>
+
+      <div class="about__text">
+        <span class="section__label handwritten">Mon histoire</span>
+        <h2 class="section__title">Un projet<br />né du collectif</h2>
+        <p>
+          Ce portfolio est bien plus qu'une vitrine personnelle — c'est un projet <strong>participatif et autofinancé</strong>,
+          porté par la conviction que l'art et le code peuvent se nourrir mutuellement pour créer quelque chose de chaud,
+          d'humain et de vivant.
+        </p>
+        <p>
+          Illustrateur et développeur front-end passionné, je travaille à l'intersection du dessin et du numérique.
+          Chaque projet est une exploration : comment rendre un site aussi expressif qu'une aquarelle ?
+          Comment donner de la chaleur à un écran froid ?
+        </p>
+
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number" data-count="24">0</span>
+            <span class="stat__label">Projets réalisés</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="3">0</span>
+            <span class="stat__label">Années d'expérience</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="12">0</span>
+            <span class="stat__label">Clients satisfaits</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="participatif-badge">
+            🤝 Rejoignez l'aventure participative !
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== SOUTENIR ====================== -->
+  <div class="support-section" id="soutenir" aria-label="Soutenir le projet">
+    <h2>Soutenez ce projet<br />autofinancé</h2>
+    <p>
+      Ce portfolio et les créations qu'il présente vivent grâce à votre soutien.
+      Chaque contribution, petite ou grande, permet de financer de nouveaux projets illustrés
+      et de garder la créativité vivante et libre.
+    </p>
+
+    <div class="support-tiers">
+      <div class="support-tier">
+        <span class="support-tier__amount">5€</span>
+        <span class="support-tier__label">☕ Un café<br />de soutien</span>
+      </div>
+      <div class="support-tier">
+        <span class="support-tier__amount">20€</span>
+        <span class="support-tier__label">🎨 Mécène<br />Illustrateur</span>
+      </div>
+      <div class="support-tier">
+        <span class="support-tier__amount">50€</span>
+        <span class="support-tier__label">🌟 Partenaire<br />Créatif</span>
+      </div>
+    </div>
+
+    <a href="#contact" class="btn btn--white">Prendre contact 🤝</a>
+  </div>
+
+  <!-- ====================== CONTACT ====================== -->
+  <section class="section" id="contact" aria-label="Contact">
+    <div class="section__header">
+      <span class="section__label handwritten">Parlons-nous</span>
+      <h2 class="section__title">Travaillons ensemble</h2>
+      <p class="section__desc">
+        Un projet d'illustration, un site à créer, ou simplement envie de soutenir l'aventure ?
+        Écrivez-moi !
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact__info">
+        <h2 class="section__title" style="font-size:1.8rem;">Restons en contact</h2>
+        <p>
+          Disponible pour des collaborations créatives, des projets front-end,
+          des illustrations sur commande et bien sûr pour agrandir cette belle aventure participative.
+        </p>
+
+        <div class="contact__links">
+          <a href="mailto:contact@portfolio.fr" class="contact__link">
+            <span class="contact__link-icon">✉️</span>
+            contact@portfolio.fr
+          </a>
+          <a href="#" class="contact__link">
+            <span class="contact__link-icon">🐦</span>
+            @asmir_creates
+          </a>
+          <a href="#" class="contact__link">
+            <span class="contact__link-icon">💼</span>
+            linkedin.com/in/asmir
+          </a>
+          <a href="#" class="contact__link">
+            <span class="contact__link-icon">🎨</span>
+            behance.net/asmir
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Prénom &amp; Nom</label>
+            <input type="text" id="name" name="name" placeholder="Marie Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" placeholder="marie@exemple.fr" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Sujet</label>
+          <select id="subject" name="subject">
+            <option value="">Choisir un sujet…</option>
+            <option value="illustration">Commande d'illustration</option>
+            <option value="web">Projet web front-end</option>
+            <option value="identite">Identité visuelle</option>
+            <option value="soutien">Soutenir le projet</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre idée…" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">
+          Envoyer le message ✦
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer" aria-label="Pied de page">
+    <span class="footer__logo">Asmir.</span>
+    <p class="footer__tagline handwritten">Design chaud — illustrations — code avec âme</p>
+
+    <nav aria-label="Liens du pied de page">
+      <ul class="footer__nav">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#soutenir">Soutenir</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <p class="footer__copy">
+      © 2026 Asmir — Projet participatif autofinancé. Fait avec ❤️ &amp; ☕
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
